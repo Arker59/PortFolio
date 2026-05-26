@@ -21,14 +21,14 @@
   },
   {
     "type": "// PROJET ACADÉMIQUE 2A",
-    "name": "Joggy (EN COURS)",
-    "shortDesc": "Le sport n'a jamais été aussi proche de chez vous.",
-    "longDesc": "Projet de deuxième année en équipe, en tant que développeur front-end et back-end, d'un site de recherche d'activités sportives avec carte interactive et accès à des pages associatives.",
-    "tech": ["Java", "Spring Boot", "React", "Docker", "Linux"],
+    "name": "ModeApp",
+    "shortDesc": "Projet d'examen de deuxième année",
+    "longDesc": "Un projet réalisé en une journée avec les langages demandé par l'école afin de représenter nos compétences acquises.",
+    "tech": ["Java", "Spring Boot", "React"],
     "github": null,
     "live": null,
     "images": [
-      "https://placehold.co/900x500/001a0d/00ff88?text=Joggy",
+      "https://placehold.co/900x500/001a0d/00ff88?text=ModeApp",
       "https://placehold.co/900x500/001a0d/00ff88?text=Work+In+Progress"
     ]
   },
