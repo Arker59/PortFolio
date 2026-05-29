@@ -61,7 +61,7 @@
     "shortDesc": "La playlist universelle de dernière minute !",
     "longDesc": "Seul développeur d'une extension Google permettant l'enregistrement de playlists ainsi que de vidéos et de sons provenant de plusieurs plateformes musicales, avec lecture interne.",
     "tech": ["JavaScript", "HTML", "CSS"],
-    "github": null,
+    "github": "https://github.com/Arker59/LastMinutePlaylist",
     "live": null,
     "images": ["media/LMP1.png", "media/LMP2.png"]
   },

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortFolio</title>
+
+  <link rel="icon" type="image/x-icon" href="media/favicon.png" />
+  <link rel="stylesheet" href="portfolio.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav id="navbar">
+    <div class="logo">LD - ARKER</div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">RETOUR</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <main class="content">
+
+    <section id="legal">
+      <div class="a4">
+
+        <div class="section-tag">// 006 — INFORMATIONS LÉGALES</div>
+        <h1 class="section-title">MENTIONS LÉGALES</h1>
+
+        <div class="legal-block">
+          <h2>ÉDITEUR DU SITE</h2>
+
+          <p>
+            Louis Daulaus<br />
+            Étudiant développeur Full-Stack<br />
+            Email : <a href="mailto:ldaulaus@et.esiea.fr">ldaulaus@et.esiea.fr</a>
+          </p>
+        </div>
+
+        <div class="legal-block">
+          <h2>HÉBERGEMENT</h2>
+
+          <p>
+            Le site est hébergé par :<br /><br />
+
+            Netlify, Inc.<br />
+            512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis<br />
+            Site :
+            <a href="https://www.netlify.com" target="_blank" rel="noopener">
+              https://www.netlify.com
+            </a>
+          </p>
+        </div>
+
+        <div class="legal-block">
+          <h2>PROPRIÉTÉ INTELLECTUELLE</h2>
+
+          <p>
+            L’ensemble du contenu présent sur ce portfolio
+            (textes, visuels, animations, projets, éléments graphiques et code)
+            est la propriété exclusive de Louis DAULAUS, sauf mention contraire.
+          </p>
+
+          <p>
+            Toute reproduction, modification ou diffusion sans autorisation
+            préalable est interdite.
+          </p>
+        </div>
+
+        <div class="legal-block">
+          <h2>DONNÉES PERSONNELLES</h2>
+
+          <p>
+            Ce site ne collecte aucune donnée personnelle à des fins commerciales.
+          </p>
+        </div>
+
+        <div class="legal-block">
+          <h2>Cookies</h2>
+
+          <p>
+            Ce site n'utilise pas de cookies de traçage ou publicitaires.
+          </p>
+        </div>
+
+        <div class="legal-block">
+          <h2>RESPONSABILITÉ</h2>
+
+          <p>
+            Malgré le soin apporté au développement du site,
+            l’éditeur ne peut garantir l’absence totale d’erreurs,
+            d’interruptions ou de problèmes techniques.
+          </p>
+
+          <p>
+            Les liens et informations fournis sont à titre informatif, L'éditeur n'est pas responsable du contenu des différents sites.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <div class="footer-info">
+      <span class="footer-copy">@ 2026 LOUIS DAULAUS</span>
+      <span class="footer-sep">—</span>
+      <span class="footer-role-txt">DÉVELOPPEUR FULL-STACK</span>
+    </div>
+
+    <nav class="footer-links">
+      <a href="index.html" class="footer-link">PORTFOLIO</a>
+    </nav>
+  </footer>
+
+  <script src="legal.js"></script>
+
+</body>
+
+</html>

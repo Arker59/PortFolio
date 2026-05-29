@@ -67,7 +67,6 @@ button {
 }
 
 @media (pointer: coarse) {
-
   #cursor,
   #cursor-ring {
     display: none !important;
@@ -650,14 +649,21 @@ section {
   text-align: center;
   cursor: none;
   overflow: hidden;
-  transition: background 0.22s, border-color 0.22s, box-shadow 0.22s;
+  transition:
+    background 0.22s,
+    border-color 0.22s,
+    box-shadow 0.22s;
 }
 
 .skill-block::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 120%, color-mix(in srgb, var(--skill-color) 18%, transparent), transparent 65%);
+  background: radial-gradient(
+    ellipse at 50% 120%,
+    color-mix(in srgb, var(--skill-color) 18%, transparent),
+    transparent 65%
+  );
   opacity: 0;
   transition: opacity 0.28s;
 }
@@ -665,7 +671,8 @@ section {
 .skill-block:hover {
   background: color-mix(in srgb, var(--skill-color) 8%, #000);
   border-color: color-mix(in srgb, var(--skill-color) 65%, transparent);
-  box-shadow: inset 0 0 24px color-mix(in srgb, var(--skill-color) 8%, transparent);
+  box-shadow: inset 0 0 24px
+    color-mix(in srgb, var(--skill-color) 8%, transparent);
   z-index: 2;
 }
 
@@ -815,7 +822,9 @@ section {
   border: 1px solid rgba(0, 255, 136, 0.14);
   background: rgba(0, 255, 136, 0.03);
   cursor: none;
-  transition: border-color 0.22s, background 0.22s;
+  transition:
+    border-color 0.22s,
+    background 0.22s;
 }
 
 .skill-popup-project:hover {
@@ -1316,8 +1325,10 @@ input[type="range"].vol {
   .skills-treemap.is-list .skill-block,
   .skill-block {
     position: static !important;
-    left: unset !important; top: unset !important;
-    width: 100% !important; height: auto !important;
+    left: unset !important;
+    top: unset !important;
+    width: 100% !important;
+    height: auto !important;
     min-height: 0 !important;
     flex-direction: row !important;
     justify-content: space-between !important;
@@ -1400,7 +1411,9 @@ input[type="range"].vol {
   position: relative;
   overflow: hidden;
   cursor: none;
-  transition: border-color 0.25s, box-shadow 0.25s;
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
 }
 
 .exp-card::after {
@@ -1570,7 +1583,9 @@ input[type="range"].vol {
   border: 1px solid rgba(0, 255, 136, 0.12);
   background: rgba(0, 255, 136, 0.02);
   cursor: none;
-  transition: border-color 0.2s, background 0.2s;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
 }
 
 .exp-popup-project:hover {
@@ -1610,7 +1625,6 @@ input[type="range"].vol {
 #print-projects {
   display: none;
 }
-
 
 @media print {
   @page {
@@ -2002,11 +2016,51 @@ input[type="range"].vol {
   }
 
   .contact-link span,
-  .contact-link>* {
+  .contact-link > * {
     display: none !important;
   }
 
   .contact-link[data-label="CV"]::after {
     content: attr(href);
   }
+}
+
+#legal {
+  min-height: 100vh;
+}
+
+.legal-block {
+  margin-bottom: 2.8rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.08);
+}
+
+.legal-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.legal-block h2 {
+  font-family: "Orbitron", sans-serif;
+  color: var(--neon);
+  font-size: 0.95rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.4);
+}
+
+.legal-block p {
+  line-height: 1.9;
+  font-size: 0.84rem;
+  color: rgba(184, 255, 212, 0.78);
+  margin-bottom: 1rem;
+}
+
+.legal-block a {
+  color: var(--neon2);
+  text-decoration: none;
+}
+
+.legal-block a:hover {
+  text-shadow: 0 0 12px var(--neon2);
 }
