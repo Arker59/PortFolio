@@ -82,7 +82,7 @@
     "longDesc": "Projet de première année en équipe, en tant que développeur front-end et back-end, d'un site de mise en relation professionnelle entre recruteurs et étudiants. Le but était de reprendre une fonctionnalité connue, le swipe, appliquée à des offres d'emploi triées via un algorithme de tri vectoriel.",
     "tech": ["PHP", "MySQL", "JavaScript", "HTML", "CSS", "VMware", "Linux"],
     "github": "https://github.com/Arker59/SkillSwipe",
-    "live": null,
+    "live": "https://ditto-projects.on.esiea.cloud/skillswipe/",
     "images": ["media/SkillSwipe1.png", "media/SkillSwipe2.jpg", "media/SkillSwipe3.jpg"]
   },
   {
@@ -92,7 +92,7 @@
     "longDesc": "Projet de première année en équipe, en tant que développeur front-end et back-end, d'un jeu web inspiré de Minecraft et Terraria dans un univers spatial. Le but était de récupérer des ressources afin de quitter une planète abandonnée après le crash d'un astronaute.",
     "tech": ["JavaScript", "HTML", "CSS", "Node.js"],
     "github": "https://github.com/Arker59/SPACECRAFT",
-    "live": null,
+    "live": "https://ditto-projects.on.esiea.cloud/game/",
     "images": ["media/SpaceCraft1.png", "media/SpaceCraft2.png", "media/SpaceCraft3.jpg"]
   },
   {
